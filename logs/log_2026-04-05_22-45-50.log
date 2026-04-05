@@ -1,0 +1,161 @@
+2026-04-05 22:45:50,709 - INFO - Resume Anlaysis Agents has been intilaized..
+2026-04-05 22:46:03,263 - INFO - Resume Anlaysis Agents has been intilaized..
+2026-04-05 22:48:11,978 - INFO - Resume Anlaysis Agents has been intilaized..
+2026-04-05 22:48:21,467 - INFO - Resume Anlaysis Agents has been intilaized..
+2026-04-05 22:49:04,321 - INFO - Resume Anlaysis Agents has been intilaized..
+2026-04-05 22:49:06,026 - INFO - Resume Anlaysis Agents has been intilaized..
+2026-04-05 22:49:06,042 - INFO - Extracting Conetent from a pdf/txt file
+2026-04-05 22:49:06,042 - INFO - Reading text from a PDF file
+2026-04-05 22:49:06,249 - INFO - PDF has read succesfully
+2026-04-05 22:49:06,249 - INFO - Extracting Conetent from a pdf/txt file
+2026-04-05 22:49:06,252 - INFO - Reading text from a PDF file
+2026-04-05 22:49:06,300 - INFO - PDF has read succesfully
+2026-04-05 22:49:06,300 - INFO - Extracting skills from JD
+2026-04-05 22:49:12,973 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:49:12,996 - INFO - Extracted skills from JD ['Machine Learning', 'MLOps', 'Data Engineering', 'Cloud Technologies', 'ML pipelines', 'Docker', 'Kubernetes', 'CI/CD', 'model versioning', 'model monitoring', 'Pandas', 'NumPy', 'PySpark', 'SQL', 'Python', 'Scikit-learn', 'TensorFlow', 'PyTorch', 'data preprocessing', 'feature engineering', 'REST APIs', 'model serving', 'Git', 'AWS', 'GCP', 'Azure', 'MLflow', 'Prometheus', 'Grafana', 'LLMs', 'LangChain', 'GenAI'] 
+2026-04-05 22:49:12,996 - INFO - Evaluation of  skill  started
+2026-04-05 22:49:12,997 - INFO - Evaluating skill Machine Learning
+2026-04-05 22:49:13,001 - INFO - Evaluating skill MLOps
+2026-04-05 22:49:13,003 - INFO - Evaluating skill Data Engineering
+2026-04-05 22:49:14,454 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:49:14,456 - INFO - Evaluating skill Cloud Technologies
+2026-04-05 22:49:14,605 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:49:14,607 - ERROR - Evaluation of skill failed
+Traceback (most recent call last):
+  File "D:\Project_75\JoB Anlyser\src\core\agents.py", line 104, in _evaluate_skill
+    result=json.loads(response.content)
+  File "D:\DevTools\Python\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\DevTools\Python\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DevTools\Python\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-04-05 22:49:14,618 - INFO - Evaluating skill ML pipelines
+2026-04-05 22:49:14,637 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:49:14,638 - ERROR - Evaluation of skill failed
+Traceback (most recent call last):
+  File "D:\Project_75\JoB Anlyser\src\core\agents.py", line 104, in _evaluate_skill
+    result=json.loads(response.content)
+  File "D:\DevTools\Python\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\DevTools\Python\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DevTools\Python\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-04-05 22:49:16,089 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:49:16,091 - ERROR - Evaluation of skill failed
+Traceback (most recent call last):
+  File "D:\Project_75\JoB Anlyser\src\core\agents.py", line 104, in _evaluate_skill
+    result=json.loads(response.content)
+  File "D:\DevTools\Python\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\DevTools\Python\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DevTools\Python\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-04-05 22:49:16,947 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-05 22:49:16,950 - ERROR - Evaluation of skill failed
+Traceback (most recent call last):
+  File "D:\Project_75\JoB Anlyser\src\core\agents.py", line 104, in _evaluate_skill
+    result=json.loads(response.content)
+  File "D:\DevTools\Python\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\DevTools\Python\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DevTools\Python\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-04-05 22:49:16,953 - ERROR - Evaluation of all skill failed
+Traceback (most recent call last):
+  File "D:\Project_75\JoB Anlyser\src\core\agents.py", line 104, in _evaluate_skill
+    result=json.loads(response.content)
+  File "D:\DevTools\Python\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\DevTools\Python\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DevTools\Python\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Project_75\JoB Anlyser\src\core\agents.py", line 115, in evaluate_skills
+    results=list(
+        executor.map(self._evaluate_skill,self.extracted_skills)
+    )
+  File "D:\DevTools\Python\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\DevTools\Python\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "D:\DevTools\Python\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "D:\DevTools\Python\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "D:\DevTools\Python\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "D:\Project_75\JoB Anlyser\src\core\agents.py", line 108, in _evaluate_skill
+    raise CustomException("Evaluation of skill failed",e)
+src.common.custom_exception.CustomException: Evaluation of skill failed | Error : Expecting value: line 1 column 1 (char 0) |File Name : D:\Project_75\JoB Anlyser\src\core\agents.py | Line Number : 104
+2026-04-05 22:49:16,966 - ERROR - Analysis failed
+Traceback (most recent call last):
+  File "D:\Project_75\JoB Anlyser\src\core\agents.py", line 104, in _evaluate_skill
+    result=json.loads(response.content)
+  File "D:\DevTools\Python\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\DevTools\Python\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DevTools\Python\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Project_75\JoB Anlyser\src\core\agents.py", line 115, in evaluate_skills
+    results=list(
+        executor.map(self._evaluate_skill,self.extracted_skills)
+    )
+  File "D:\DevTools\Python\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\DevTools\Python\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "D:\DevTools\Python\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "D:\DevTools\Python\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "D:\DevTools\Python\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "D:\Project_75\JoB Anlyser\src\core\agents.py", line 108, in _evaluate_skill
+    raise CustomException("Evaluation of skill failed",e)
+src.common.custom_exception.CustomException: Evaluation of skill failed | Error : Expecting value: line 1 column 1 (char 0) |File Name : D:\Project_75\JoB Anlyser\src\core\agents.py | Line Number : 104
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Project_75\JoB Anlyser\src\core\agents.py", line 145, in analye
+    result=self.evaluate_skills()
+  File "D:\Project_75\JoB Anlyser\src\core\agents.py", line 136, in evaluate_skills
+    raise CustomException("Evaluation of all skill failed",e)
+src.common.custom_exception.CustomException: Evaluation of all skill failed | Error : Evaluation of skill failed | Error : Expecting value: line 1 column 1 (char 0) |File Name : D:\Project_75\JoB Anlyser\src\core\agents.py | Line Number : 104 |File Name : D:\Project_75\JoB Anlyser\src\core\agents.py | Line Number : 115

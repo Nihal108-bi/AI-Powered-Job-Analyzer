@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: JOB-ANALYSER
+Version: 1.0.0
+Author: Nihal Jaiswal
+Requires-Dist: streamlit
+Requires-Dist: langchain-openai
+Requires-Dist: pypdf
+Dynamic: author
+Dynamic: requires-dist

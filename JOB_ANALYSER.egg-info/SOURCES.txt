@@ -1,0 +1,10 @@
+setup.py
+JOB_ANALYSER.egg-info/PKG-INFO
+JOB_ANALYSER.egg-info/SOURCES.txt
+JOB_ANALYSER.egg-info/dependency_links.txt
+JOB_ANALYSER.egg-info/requires.txt
+JOB_ANALYSER.egg-info/top_level.txt
+src/__init__.py
+src/common/__init__.py
+src/core/__init__.py
+src/ui/__init__.py
